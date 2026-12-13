@@ -1,0 +1,81 @@
+[bar]
+background = "#201715"
+background-alpha = 1.0
+text = "#f4d5ac"
+active = "#ff8865"
+size-horizontal = 30
+size-vertical = 32
+scale-with-font = true
+
+[hyprland]
+active-border = "rgb(ef714f) rgb(ffcb8e) 45deg"
+active-border-foreground = "#e2ad7c"
+
+[controls]
+normal-border = "#c69b76"
+normal-border-alpha = 0.48
+hover-cursor-border = "#ffbf88"
+hover-cursor-border-alpha = 0.7
+focus-border = "#ff946b"
+focus-border-alpha = 1.0
+selected-border = "#ff946b"
+selected-border-width = "1 1 1 3"
+selected-fill-alpha = 0.12
+
+[popups]
+background = "#2c201c"
+border = "#c99164"
+border-width = 2
+
+[tooltip]
+background = "#f4d5ac"
+text = "#241b19"
+border = "#432a21"
+background-alpha = 1.0
+
+[notifications]
+background = "#2c201c"
+border = "#f18256"
+border-width = "1 1 1 5"
+countdown = "#ffce88"
+
+[launcher]
+background = "#241b19"
+background-alpha = 0.99
+border = "#e2ad7c"
+scrim = "#160f0e"
+scrim-alpha = 0.56
+selected-background = "#f4d5ac"
+selected-background-alpha = 1.0
+selected-text = "#301b16"
+selected-border = "#ef714f"
+selected-border-alpha = 1.0
+
+[menu]
+background = "#241b19"
+border = "#e2ad7c"
+scrim = "#160f0e"
+scrim-alpha = 0.52
+selected-background = "#694034"
+selected-background-alpha = 1.0
+selected-text = "#ffebce"
+selected-border = "#ff946b"
+selected-border-alpha = 0.85
+
+[polkit]
+background = "#241b19"
+accent = "#ff946b"
+border = "#ffcb8e"
+
+[lock]
+background = "#1c1514"
+background-alpha = 0.96
+placeholder = "#d4ab87"
+border = "#e2ad7c"
+border-active = "#ff946b"
+selection = "#ef714f"
+
+[image-picker]
+selected-border = "#ff946b"
+unselected-border = "#ffebce"
+unselected-border-alpha = 0.45

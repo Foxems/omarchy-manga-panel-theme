@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
+<path fill="#211614" d="M37 24L503 22 482 502 11 498Z"/>
+<path fill="#ffe1ae" stroke="#291812" stroke-width="12" d="M33 12L492 15 472 484 13 479Z"/>
+<path fill="#eaba80" d="M29 375L178 463H29Z"/>
+<circle cx="386" cy="112" r="80" fill="#ce5531"/>
+<path fill="#ffe1ae" d="M292 138L394 118 355 135 467 116V130L326 158 365 138Z"/>
+<path fill="none" stroke="#39231c" stroke-width="7" d="M49 32L472 33 453 464 33 460Z"/>
+<circle cx="51" cy="445" r="5.0" fill="#77402a"/><circle cx="65" cy="445" r="5.0" fill="#77402a"/><circle cx="79" cy="445" r="5.0" fill="#77402a"/><circle cx="93" cy="445" r="5.0" fill="#77402a"/><circle cx="107" cy="445" r="5.0" fill="#77402a"/><circle cx="121" cy="445" r="5.0" fill="#77402a"/><circle cx="135" cy="445" r="5.0" fill="#77402a"/><circle cx="149" cy="445" r="5.0" fill="#77402a"/><circle cx="163" cy="445" r="5.0" fill="#77402a"/><circle cx="177" cy="445" r="5.0" fill="#77402a"/><circle cx="191" cy="445" r="5.0" fill="#77402a"/><circle cx="205" cy="445" r="5.0" fill="#77402a"/><circle cx="219" cy="445" r="5.0" fill="#77402a"/><circle cx="51" cy="431" r="4.55" fill="#77402a"/><circle cx="65" cy="431" r="4.55" fill="#77402a"/><circle cx="79" cy="431" r="4.55" fill="#77402a"/><circle cx="93" cy="431" r="4.55" fill="#77402a"/><circle cx="107" cy="431" r="4.55" fill="#77402a"/><circle cx="121" cy="431" r="4.55" fill="#77402a"/><circle cx="135" cy="431" r="4.55" fill="#77402a"/><circle cx="149" cy="431" r="4.55" fill="#77402a"/><circle cx="163" cy="431" r="4.55" fill="#77402a"/><circle cx="177" cy="431" r="4.55" fill="#77402a"/><circle cx="191" cy="431" r="4.55" fill="#77402a"/><circle cx="51" cy="417" r="4.1" fill="#77402a"/><circle cx="65" cy="417" r="4.1" fill="#77402a"/><circle cx="79" cy="417" r="4.1" fill="#77402a"/><circle cx="93" cy="417" r="4.1" fill="#77402a"/><circle cx="107" cy="417" r="4.1" fill="#77402a"/><circle cx="121" cy="417" r="4.1" fill="#77402a"/><circle cx="135" cy="417" r="4.1" fill="#77402a"/><circle cx="149" cy="417" r="4.1" fill="#77402a"/><circle cx="163" cy="417" r="4.1" fill="#77402a"/><circle cx="51" cy="403" r="3.65" fill="#77402a"/><circle cx="65" cy="403" r="3.65" fill="#77402a"/><circle cx="79" cy="403" r="3.65" fill="#77402a"/><circle cx="93" cy="403" r="3.65" fill="#77402a"/><circle cx="107" cy="403" r="3.65" fill="#77402a"/><circle cx="121" cy="403" r="3.65" fill="#77402a"/><circle cx="135" cy="403" r="3.65" fill="#77402a"/><circle cx="51" cy="389" r="3.2" fill="#77402a"/><circle cx="65" cy="389" r="3.2" fill="#77402a"/><circle cx="79" cy="389" r="3.2" fill="#77402a"/><circle cx="93" cy="389" r="3.2" fill="#77402a"/><circle cx="107" cy="389" r="3.2" fill="#77402a"/><circle cx="51" cy="375" r="2.75" fill="#77402a"/><circle cx="65" cy="375" r="2.75" fill="#77402a"/><circle cx="79" cy="375" r="2.75" fill="#77402a"/><circle cx="51" cy="361" r="2.3" fill="#77402a"/><g transform="translate(252 253) scale(0.8046875) translate(-256.0 -256.0)">
+  <title>Google Photos</title>
+  <desc>Google Photos' logo in the theme's colors: its four-petal pinwheel, outlined in the main color and filled pale, with a hard shadow.</desc>
+  <defs>
+    <linearGradient id="main" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="{{ icon_main }}"/>
+      <stop offset="1" stop-color="{{ icon_main_end }}"/>
+    </linearGradient>
+  </defs>
+  <g transform="translate(256 256) scale(1.2) translate(-256 -256)">
+    <!-- The logo's own drawing, on its 24 unit square. -->
+    <g transform="translate(88 88) scale(14)">
+      <!-- Its silhouette, as one hard shadow, as Hype's slides. -->
+      <g fill="{{ icon_shadow }}" transform="translate(0 .6)">
+        <path d="M12.678 16.672c0 2.175 .002 4.565 -.001 6.494c-.001 .576 -.244 .814 -.817 .833c-7.045 .078 -8.927 -7.871 -4.468 -11.334c-1.95 .016 -4.019 .007 -5.986 .007c-1.351 0 -1.414 -.01 -1.405 -1.351c.258 -6.583 7.946 -8.275 11.323 -3.936L11.308 .928c-.001 -.695 .212 -.906 .906 -.925c6.409 -.187 9.16 7.308 4.426 11.326l6.131 .002c1.097 0 1.241 .105 1.228 1.217c-.223 6.723 -7.802 8.376 -11.321 4.124z"/>
+        <path d="M12.68 1.388l-.003 9.972c6.56 -.465 6.598 -9.532 .003 -9.972z"/>
+        <path d="M11.32 22.612l-.001 -9.97c-6.927 .598 -6.29 9.726 .002 9.97z"/>
+        <path d="M1.4 11.315l9.95 .008c-.527 -6.829 -9.762 -6.367 -9.95 -.008z"/>
+        <path d="M12.638 12.68c.682 6.875 9.67 6.284 9.977 .01z"/>
+      </g>
+      <!-- What the logo leaves open, pale. -->
+      <g fill="{{ icon_paper }}">
+        <path d="M12.678 16.672c0 2.175 .002 4.565 -.001 6.494c-.001 .576 -.244 .814 -.817 .833c-7.045 .078 -8.927 -7.871 -4.468 -11.334c-1.95 .016 -4.019 .007 -5.986 .007c-1.351 0 -1.414 -.01 -1.405 -1.351c.258 -6.583 7.946 -8.275 11.323 -3.936L11.308 .928c-.001 -.695 .212 -.906 .906 -.925c6.409 -.187 9.16 7.308 4.426 11.326l6.131 .002c1.097 0 1.241 .105 1.228 1.217c-.223 6.723 -7.802 8.376 -11.321 4.124z"/>
+        <path d="M12.68 1.388l-.003 9.972c6.56 -.465 6.598 -9.532 .003 -9.972z"/>
+        <path d="M11.32 22.612l-.001 -9.97c-6.927 .598 -6.29 9.726 .002 9.97z"/>
+        <path d="M1.4 11.315l9.95 .008c-.527 -6.829 -9.762 -6.367 -9.95 -.008z"/>
+        <path d="M12.638 12.68c.682 6.875 9.67 6.284 9.977 .01z"/>
+      </g>
+      <!-- The logo itself. -->
+      <path d="M12.678 16.672c0 2.175.002 4.565-.001 6.494-.001.576-.244.814-.817.833-7.045.078-8.927-7.871-4.468-11.334-1.95.016-4.019.007-5.986.007-1.351 0-1.414-.01-1.405-1.351.258-6.583 7.946-8.275 11.323-3.936L11.308.928c-.001-.695.212-.906.906-.925 6.409-.187 9.16 7.308 4.426 11.326l6.131.002c1.097 0 1.241.105 1.228 1.217-.223 6.723-7.802 8.376-11.321 4.124zm.002-15.284l-.003 9.972c6.56-.465 6.598-9.532.003-9.972zm-1.36 21.224l-.001-9.97c-6.927.598-6.29 9.726.002 9.97zM1.4 11.315l9.95.008c-.527-6.829-9.762-6.367-9.95-.008zm11.238 1.365c.682 6.875 9.67 6.284 9.977.01z" fill="url(#main)"/>
+    </g>
+  </g>
+</g></svg>

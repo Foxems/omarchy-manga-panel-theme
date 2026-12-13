@@ -1,0 +1,21 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+state="${HOME:?}/.local/state/omarchy"
+saved="$state/manga-panel.previous-icons"
+exec 6>"$state/.manga-panel.lock"
+flock 6
+
+# A later theme switch may have finished while this hook was waiting.
+current=$(omarchy icons current --id)
+if [[ $(omarchy theme current) == "Manga Panel" ]]; then
+  if [[ $current != manga-panel ]]; then
+    printf '%s\n' "$current" > "$saved"
+    omarchy icons set manga-panel
+  fi
+elif [[ -s $saved ]]; then
+  if [[ $current == manga-panel ]]; then
+    omarchy icons set "$(<"$saved")" || omarchy icons set papercraft
+  fi
+  rm -f -- "$saved"
+fi
