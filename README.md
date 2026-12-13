@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <b>Two pages in brown ink and vermilion.</b><br>
+  <b>Six pages in brown ink and vermilion.</b><br>
   A dark <a href="https://omarchy.org/">Omarchy</a> theme with warm paper text, amber borders and a panel for every icon.
 </p>
 
@@ -60,14 +60,25 @@ To disable it for both themes, run `bash ~/.config/omarchy/hooks/theme-set.d/fox
 
 ## Wallpapers
 
+Click a wallpaper to open it at 1920 × 1080. Run `omarchy theme bg next` to cycle through all six.
+
 <p align="center">
   <a href="backgrounds/1-resolve.jpg"><img src="backgrounds/1-resolve.jpg" width="49%" alt="Resolve — three portraits in narrow vertical panels"></a>
-  <a href="backgrounds/2-vermilion.jpg"><img src="backgrounds/2-vermilion.jpg" width="49%" alt="Vermilion — a swordsman beneath a flowering tree"></a>
+  <a href="backgrounds/2-vermilion.jpg"><img src="backgrounds/2-vermilion.jpg" width="49%" alt="Vermilion — a swordsman beneath a flowering tree"></a><br>
+  <sub>Resolve · Vermilion</sub>
 </p>
 
-**Resolve** · **Vermilion**
+<p align="center">
+  <a href="backgrounds/3-solar-eclipse.jpg"><img src="backgrounds/3-solar-eclipse.jpg" width="49%" alt="Solar Eclipse — a shrine dancer and a temple beneath an eclipse"></a>
+  <a href="backgrounds/4-dragon-kiln.jpg"><img src="backgrounds/4-dragon-kiln.jpg" width="49%" alt="Dragon Kiln — a dragon rising from a potter’s kiln"></a><br>
+  <sub>Solar Eclipse · Dragon Kiln</sub>
+</p>
 
-Open an image for the full page, or run `omarchy theme bg next` to turn to the next one.
+<p align="center">
+  <a href="backgrounds/5-midnight-express.jpg"><img src="backgrounds/5-midnight-express.jpg" width="49%" alt="Midnight Express — a steam train crossing a moonlit viaduct"></a>
+  <a href="backgrounds/6-ascension.jpg"><img src="backgrounds/6-ascension.jpg" width="49%" alt="Ascension — a monk beside a koi leaping up a waterfall"></a><br>
+  <sub>Midnight Express · Ascension</sub>
+</p>
 
 ## Icons
 
