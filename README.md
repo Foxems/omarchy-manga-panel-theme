@@ -23,6 +23,19 @@ omarchy theme install https://github.com/Foxems/omarchy-manga-panel-theme.git
 
 Tested on Omarchy 4.6.1. The theme opens on **Resolve**. Your current icons stay in place unless you install the set below. Save any edits to an existing `manga-panel` theme first. Omarchy replaces that folder when it installs.
 
+### Fastfetch
+
+For a coral logo and warm section labels, install the [Fastfetch hook](foxems-fastfetch) once:
+
+```sh
+bash ~/.config/omarchy/themes/manga-panel/foxems-fastfetch --install
+```
+
+Run `fastfetch` again to see the change. The same hook supports Anime.
+It leaves personal configs alone and switches back to stock on other themes.
+While active, Omarchy's About window uses the stock English layout without the animated highlight.
+To disable it for both themes, run `bash ~/.config/omarchy/hooks/theme-set.d/foxems-fastfetch --uninstall`.
+
 <p align="center"><img src="assets/divider.svg" width="100%" alt=""></p>
 
 ## Wallpapers
