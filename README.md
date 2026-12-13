@@ -12,9 +12,19 @@
 </p>
 
 <p align="center">
+  <a href="assets/session.webp"><img src="assets/session.webp" width="100%" alt="Manga Panel with Fastfetch in Foot and the amber and coral palette open in Neovim against the Vermilion wallpaper"></a><br>
+  <sub>Vermilion · Fastfetch in Foot · Neovim with color swatches</sub>
+</p>
+
+<details>
+<summary>Clean desktop with the original icons</summary>
+
+<p align="center">
   <a href="assets/desktop.webp"><img src="assets/desktop.webp" width="100%" alt="Manga Panel on an empty Omarchy desktop with the Vermilion wallpaper, translucent bar and original dock icons"></a><br>
   <sub>Desktop screenshot · Vermilion · Original icons · 2560 × 1440</sub>
 </p>
+
+</details>
 
 <details>
 <summary>Desktop mockup with a terminal and the optional Manga Panel icons</summary>
@@ -93,3 +103,7 @@ Theme and panel frames by [Foxems](https://github.com/Foxems). The desktop mocku
 
 - [Foot](icons/foot.svg.tpl) uses Lennard Hofmann's footprint, adapted under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 - [Neovim](icons/nvim.svg.tpl) uses Jason Long's mark, adapted under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
+
+## License
+
+[MIT License](LICENSE) · Copyright © 2026 Foxems. Third-party artwork retains the licenses listed in [Credits](#credits).
