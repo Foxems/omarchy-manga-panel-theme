@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  <img src="preview.png" width="100%" alt="Desktop preview with Resolve, dark brown windows and a coral-to-amber border">
+  <img src="preview.png" width="100%" alt="Desktop mockup with Resolve, a dark brown terminal and the optional Manga Panel dock icons">
 </p>
 
 ## Install
@@ -67,7 +67,7 @@ omarchy theme remove manga-panel
 
 ## Credits
 
-Theme and panel frames by [Foxems](https://github.com/Foxems). The desktop preview was rendered with Omarchy. The icons adapt [Omarchy Papercraft](https://github.com/omacom/omarchy/tree/quattro/icons/papercraft) with new frames, colors and shading. See the [upstream license](assets/Papercraft-LICENSE.txt).
+Theme and panel frames by [Foxems](https://github.com/Foxems). The desktop mockup shows the optional icons, adapted from [Omarchy Papercraft](https://github.com/omacom/omarchy/tree/quattro/icons/papercraft) with new frames, colors and shading. See the [upstream license](assets/Papercraft-LICENSE.txt).
 
 - [Foot](icons/foot.svg.tpl) uses Lennard Hofmann's footprint, adapted under [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
 - [Neovim](icons/nvim.svg.tpl) uses Jason Long's mark, adapted under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/).
