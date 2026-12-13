@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <b>Three pages in brown ink and vermilion.</b><br>
+  <b>Two pages in brown ink and vermilion.</b><br>
   A dark <a href="https://omarchy.org/">Omarchy</a> theme with warm paper text, amber borders and a panel for every icon.
 </p>
 
@@ -51,12 +51,11 @@ To disable it for both themes, run `bash ~/.config/omarchy/hooks/theme-set.d/fox
 ## Wallpapers
 
 <p align="center">
-  <a href="backgrounds/1-resolve.jpg"><img src="backgrounds/1-resolve.jpg" width="32%" alt="Resolve — three portraits in narrow vertical panels"></a>
-  <a href="backgrounds/2-vermilion.jpg"><img src="backgrounds/2-vermilion.jpg" width="32%" alt="Vermilion — a swordsman beneath a flowering tree"></a>
-  <a href="backgrounds/3-far-shore.jpg"><img src="backgrounds/3-far-shore.jpg" width="32%" alt="Far Shore — a ship at sunset between two portraits"></a>
+  <a href="backgrounds/1-resolve.jpg"><img src="backgrounds/1-resolve.jpg" width="49%" alt="Resolve — three portraits in narrow vertical panels"></a>
+  <a href="backgrounds/2-vermilion.jpg"><img src="backgrounds/2-vermilion.jpg" width="49%" alt="Vermilion — a swordsman beneath a flowering tree"></a>
 </p>
 
-**Resolve** · **Vermilion** · **Far Shore**
+**Resolve** · **Vermilion**
 
 Open an image for the full page, or run `omarchy theme bg next` to turn to the next one.
 
