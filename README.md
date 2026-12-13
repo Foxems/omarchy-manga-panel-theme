@@ -12,8 +12,18 @@
 </p>
 
 <p align="center">
+  <a href="assets/desktop.webp"><img src="assets/desktop.webp" width="100%" alt="Manga Panel on an empty Omarchy desktop with the Vermilion wallpaper, translucent bar and original dock icons"></a><br>
+  <sub>Desktop screenshot · Vermilion · Original icons · 2560 × 1440</sub>
+</p>
+
+<details>
+<summary>Desktop mockup with a terminal and the optional Manga Panel icons</summary>
+
+<p align="center">
   <img src="preview.png" width="100%" alt="Desktop mockup with Resolve, a dark brown terminal and the optional Manga Panel dock icons">
 </p>
+
+</details>
 
 ## Install
 
@@ -21,7 +31,7 @@
 omarchy theme install https://github.com/Foxems/omarchy-manga-panel-theme.git
 ```
 
-Tested on Omarchy 4.6.1. The theme opens on **Resolve**. Your current icons stay in place unless you install the set below. Save any edits to an existing `manga-panel` theme first. Omarchy replaces that folder when it installs.
+Tested on Omarchy 4.6.1. On first install, the theme opens on **Resolve**. Run `omarchy theme bg next` once from Resolve to see **Vermilion**, shown in the screenshot. Your current icons stay in place unless you install the set below. Save any edits to an existing `manga-panel` theme first. Omarchy replaces that folder when it installs.
 
 ### Fastfetch
 
